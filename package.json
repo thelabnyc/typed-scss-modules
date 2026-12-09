@@ -62,7 +62,7 @@
   },
   "devDependencies": {
     "@thelabnyc/standards": "^0.6.0",
-    "@tsconfig/node24": "^24.0.3",
+    "@tsconfig/node26": "^26.0.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.0.0",
     "@types/reserved-words": "^0.1.4",
