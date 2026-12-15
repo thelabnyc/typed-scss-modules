@@ -1,5 +1,33 @@
 # Changelog
 
+## v9.0.0 (2026-12-15)
+
+### BREAKING CHANGE
+
+- typed-scss-modules now needs Node 26.
+- chalk 6 requires Node.js 22, and yargs 18 needs 22.12 on
+the 22.x line, so Node.js 20 is no longer supported.
+
+### Feat
+
+- move to Node 26 (#39179)
+
+### Fix
+
+- **deps**: update package-lock.json for @tsconfig/node26
+- **deps**: update dependency glob to v15
+- **deps**: update dependency glob to v14
+- **deps**: update dependency minimatch to v11
+- raise Node engine floor to chokidar 6's and log watcher errors
+- **deps**: update dependency chokidar to v6
+- **deps**: require Node.js 22.12 or newer
+- **deps**: update dependency chalk to v6
+- **deps**: update dependency postcss-modules to v9
+- **deps**: update dependency glob to v13
+- **deps**: update dependency chokidar to v5
+- **deps**: update dependency esbuild to ^0.28.0
+- **deps**: update dependency esbuild to ^0.27.0
+
 ## v8.2.4 (2025-09-17)
 
 ### Fix
