@@ -1,12 +1,14 @@
 # Changelog
 
+## v9.0.1 (2026-12-15)
+
 ## v9.0.0 (2026-12-15)
 
 ### BREAKING CHANGE
 
 - typed-scss-modules now needs Node 26.
 - chalk 6 requires Node.js 22, and yargs 18 needs 22.12 on
-the 22.x line, so Node.js 20 is no longer supported.
+  the 22.x line, so Node.js 20 is no longer supported.
 
 ### Feat
 
