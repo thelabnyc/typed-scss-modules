@@ -42,7 +42,7 @@
     "format": "prettier . --write"
   },
   "peerDependencies": {
-    "sass": "^1.89.0"
+    "sass": "^2.0.0"
   },
   "dependencies": {
     "bundle-require": "^5.1.0",
