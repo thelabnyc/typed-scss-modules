@@ -253,6 +253,27 @@ describe("fileToClassNames", () => {
             expect(result).toEqual(["globalStyle"]);
         });
     });
+
+    describe("includePaths", () => {
+        const file = `${base}/nested-styles/style.scss`;
+        const additionalData = '@use "__tests__/dummy-styles/style";';
+
+        it("does not resolve imports from the current directory by default", async () => {
+            await expect(
+                fileToClassNames(file, { additionalData }),
+            ).rejects.toThrow("Can't find stylesheet to import.");
+        });
+
+        it("resolves imports from the current directory when it is included", async () => {
+            const result = await fileToClassNames(file, {
+                additionalData,
+                includePaths: [process.cwd()],
+            });
+
+            expect(result).toEqual(["nestedStyles", "someClass"]);
+        });
+    });
+
     describe("SASS comments", () => {
         it("ignores // comments", async () => {
             const result = await fileToClassNames(
